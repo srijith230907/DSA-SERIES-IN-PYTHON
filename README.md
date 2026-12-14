@@ -18,3 +18,10 @@ Day 4/500:
 Learnt Call by value, Call by reference did three programs, it was crazy
 now i am going to the event "Gemini for Bharat" 
 seeyaa !!
+
+Day 5/500:
+Was a sunday, Spent a day with my parents, uninstalled free fire max, learnt life lessions
+
+Day 6/500:
+Practical exams are coming up, have to write record, started pointers, did not code, learnt theory stuff...
+probably cannot go on with this intensity due to exams, i have to reduce it to half an hour per day
