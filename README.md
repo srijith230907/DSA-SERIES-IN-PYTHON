@@ -25,3 +25,9 @@ Was a sunday, Spent a day with my parents, uninstalled free fire max, learnt lif
 Day 6/500:
 Practical exams are coming up, have to write record, started pointers, did not code, learnt theory stuff...
 probably cannot go on with this intensity due to exams, i have to reduce it to half an hour per day
+
+Day 7/500:Record writing and community project
+
+Day 8/500: Decided to change the language from C to Python due to time issues, as i need to learn fast, python becomes really good for me and value for time
+starting DSA in python from day 9 (17-12-2026)
+while keeping the C programs in the repo as they cover the basics
